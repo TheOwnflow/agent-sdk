@@ -212,6 +212,10 @@ It runs every rule `agent:validate` checks, builds the agent the way the platfor
 - A new version is a new submission with a higher `version`.
 - We may switch an agent off if it breaks these rules, fails or harms users.
 
+## Contributing and security
+
+Issues and pull requests are welcome for the SDK and its tools: read [CONTRIBUTING.md](CONTRIBUTING.md) first (this repository is generated from our source repository, so a pull request is a proposal; agents are submitted with the form, not by pull request). A security problem goes to the private form in [SECURITY.md](SECURITY.md), never to a public issue. See also [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
 ## License
 
 The SDK is MIT licensed (see `LICENSE`).
